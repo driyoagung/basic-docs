@@ -15,7 +15,8 @@
     "docs/inertia-react",
     "docs/inertia-vue",
     "docs/mysql",
-    "docs/postgres-sql"
+    "docs/postgres-sql",
+    "docs/svelte"
   ],
   "scripts": {
     "dev:laravel": "npm run dev --workspace=laravel-docs",
@@ -29,6 +30,7 @@
     "dev:inertia-vue": "npm run dev --workspace=inertia-vue-docs",
     "dev:mysql": "npm run dev --workspace=mysql-docs",
     "dev:postgresql": "npm run dev --workspace=postgresql-docs",
+    "dev:svelte": "npm run dev --workspace=svelte-docs",
     "build:laravel": "npm run build --workspace=laravel-docs",
     "build:react": "npm run build --workspace=react-docs",
     "build:tailwind": "npm run build --workspace=tailwind-docs",
@@ -40,6 +42,7 @@
     "build:inertia-vue": "npm run build --workspace=inertia-vue-docs",
     "build:mysql": "npm run build --workspace=mysql-docs",
     "build:postgresql": "npm run build --workspace=postgresql-docs",
+    "build:svelte": "npm run build --workspace=svelte-docs",
     "build:all": "npm run build --workspaces --if-present",
     "preview:laravel": "npm run preview --workspace=laravel-docs",
     "preview:react": "npm run preview --workspace=react-docs",
@@ -52,6 +55,7 @@
     "preview:inertia-vue": "npm run preview --workspace=inertia-vue-docs",
     "preview:mysql": "npm run preview --workspace=mysql-docs",
     "preview:postgresql": "npm run preview --workspace=postgresql-docs",
+    "preview:svelte": "npm run preview --workspace=svelte-docs",
     "clean": "rimraf \"docs/*/.vitepress/dist\" \"docs/*/.vitepress/cache\""
   },
   "devDependencies": {
